@@ -1,0 +1,583 @@
+{
+  "split": "tuning",
+  "density": "normal",
+  "config": {
+    "sigma_a": 8.0,
+    "r_scale": 3.0,
+    "cost": "mahalanobis",
+    "euclid_gate": 2.0,
+    "gate": 9.21,
+    "assoc": "hungarian",
+    "byte": true,
+    "high": 0.5,
+    "low": 0.1,
+    "new_thresh": 0.6,
+    "oru": true,
+    "n_init": 1,
+    "max_age": 10,
+    "output_coast": 0
+  },
+  "seeds": [
+    574228,
+    348569,
+    896265,
+    597547
+  ],
+  "examples": [
+    {
+      "event": {
+        "seed": "574228",
+        "t_s": "1.4",
+        "actor": "13",
+        "kind": "bike",
+        "old_id": "3",
+        "new_id": "9",
+        "gap_steps": "11",
+        "pair_bike": "False",
+        "after_occlusion": "True"
+      },
+      "frames": [
+        {
+          "t_s": 0.2,
+          "occlusion": 0.55,
+          "scorable": true,
+          "detection_scores": [],
+          "detection_positions_world": [],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 1,
+              "position_world": [
+                42.1405,
+                -3.5056
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 0.3,
+          "occlusion": 0.55,
+          "scorable": true,
+          "detection_scores": [
+            0.1918
+          ],
+          "detection_positions_world": [
+            [
+              38.5311,
+              -1.5969
+            ]
+          ],
+          "nearby_output_tracks": [
+            {
+              "id": 3,
+              "distance_m": 0.874
+            }
+          ],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                39.031,
+                -1.9381
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 0.4,
+          "occlusion": 0.3667,
+          "scorable": true,
+          "detection_scores": [],
+          "detection_positions_world": [],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 1,
+              "position_world": [
+                37.8274,
+                -1.5051
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 0.5,
+          "occlusion": 0.3667,
+          "scorable": true,
+          "detection_scores": [
+            0.408
+          ],
+          "detection_positions_world": [
+            [
+              40.0557,
+              -1.6675
+            ]
+          ],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 2,
+              "position_world": [
+                36.6238,
+                -1.0722
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 0.6,
+          "occlusion": 0.3667,
+          "scorable": true,
+          "detection_scores": [],
+          "detection_positions_world": [],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 3,
+              "position_world": [
+                35.4202,
+                -0.6392
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 0.7,
+          "occlusion": 0.3667,
+          "scorable": true,
+          "detection_scores": [
+            0.3736
+          ],
+          "detection_positions_world": [
+            [
+              41.2044,
+              -1.1836
+            ]
+          ],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 4,
+              "position_world": [
+                34.2166,
+                -0.2063
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 0.8,
+          "occlusion": 0.3667,
+          "scorable": true,
+          "detection_scores": [],
+          "detection_positions_world": [],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 5,
+              "position_world": [
+                33.013,
+                0.2266
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 0.9,
+          "occlusion": 0.3667,
+          "scorable": true,
+          "detection_scores": [
+            0.2426
+          ],
+          "detection_positions_world": [
+            [
+              43.3446,
+              -1.3579
+            ]
+          ],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                30.9282,
+                -0.3376
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 1.0,
+          "occlusion": 0.3667,
+          "scorable": true,
+          "detection_scores": [],
+          "detection_positions_world": [],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 1,
+              "position_world": [
+                29.6304,
+                -0.0838
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 1.1,
+          "occlusion": 0.1833,
+          "scorable": true,
+          "detection_scores": [],
+          "detection_positions_world": [],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 2,
+              "position_world": [
+                28.3325,
+                0.17
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 1.2,
+          "occlusion": 0.1833,
+          "scorable": true,
+          "detection_scores": [
+            0.386
+          ],
+          "detection_positions_world": [
+            [
+              45.4673,
+              -0.5634
+            ]
+          ],
+          "nearby_output_tracks": [],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                28.5549,
+                0.3711
+              ]
+            },
+            "9": null
+          }
+        },
+        {
+          "t_s": 1.3,
+          "occlusion": 0.1833,
+          "scorable": true,
+          "detection_scores": [
+            0.5676
+          ],
+          "detection_positions_world": [
+            [
+              46.8039,
+              -2.1232
+            ]
+          ],
+          "nearby_output_tracks": [
+            {
+              "id": 9,
+              "distance_m": 2.1011
+            }
+          ],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 1,
+              "position_world": [
+                27.5765,
+                0.6184
+              ]
+            },
+            "9": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                46.9051,
+                -3.6199
+              ]
+            }
+          }
+        },
+        {
+          "t_s": 1.4,
+          "occlusion": 0.1833,
+          "scorable": true,
+          "detection_scores": [
+            0.5683
+          ],
+          "detection_positions_world": [
+            [
+              47.7953,
+              -1.7835
+            ]
+          ],
+          "nearby_output_tracks": [
+            {
+              "id": 9,
+              "distance_m": 0.715
+            }
+          ],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 2,
+              "position_world": [
+                26.598,
+                0.8658
+              ]
+            },
+            "9": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                47.5588,
+                -2.2715
+              ]
+            }
+          }
+        },
+        {
+          "t_s": 1.5,
+          "occlusion": 0.1833,
+          "scorable": true,
+          "detection_scores": [],
+          "detection_positions_world": [],
+          "nearby_output_tracks": [
+            {
+              "id": 9,
+              "distance_m": 1.4778
+            }
+          ],
+          "event_track_states": {
+            "3": {
+              "state": "confirmed",
+              "missed_steps": 3,
+              "position_world": [
+                25.6196,
+                1.1131
+              ]
+            },
+            "9": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                47.0901,
+                -2.5455
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "event": {
+        "seed": "348569",
+        "t_s": "0.2",
+        "actor": "18",
+        "kind": "bike",
+        "old_id": "2",
+        "new_id": "6",
+        "gap_steps": "1",
+        "pair_bike": "True",
+        "after_occlusion": "False"
+      },
+      "frames": [
+        {
+          "t_s": 0.0,
+          "occlusion": 0.0,
+          "scorable": true,
+          "detection_scores": [
+            0.6612
+          ],
+          "detection_positions_world": [
+            [
+              12.6385,
+              -2.8514
+            ]
+          ],
+          "nearby_output_tracks": [
+            {
+              "id": 1,
+              "distance_m": 3.4681
+            },
+            {
+              "id": 2,
+              "distance_m": 0.3385
+            }
+          ],
+          "event_track_states": {
+            "2": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                12.6385,
+                -2.8514
+              ]
+            },
+            "6": null
+          }
+        },
+        {
+          "t_s": 0.1,
+          "occlusion": 0.0,
+          "scorable": true,
+          "detection_scores": [
+            0.6732
+          ],
+          "detection_positions_world": [
+            [
+              13.7355,
+              -2.6126
+            ]
+          ],
+          "nearby_output_tracks": [
+            {
+              "id": 2,
+              "distance_m": 0.1584
+            },
+            {
+              "id": 6,
+              "distance_m": 1.0049
+            }
+          ],
+          "event_track_states": {
+            "2": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                13.5721,
+                -2.6481
+              ]
+            },
+            "6": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                13.5307,
+                -1.6909
+              ]
+            }
+          }
+        },
+        {
+          "t_s": 0.2,
+          "occlusion": 0.0,
+          "scorable": true,
+          "detection_scores": [
+            0.6138
+          ],
+          "detection_positions_world": [
+            [
+              14.7374,
+              -2.7606
+            ]
+          ],
+          "nearby_output_tracks": [
+            {
+              "id": 2,
+              "distance_m": 1.4355
+            },
+            {
+              "id": 6,
+              "distance_m": 0.0819
+            }
+          ],
+          "event_track_states": {
+            "2": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                15.0853,
+                -3.9992
+              ]
+            },
+            "6": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                14.5549,
+                -2.5988
+              ]
+            }
+          }
+        },
+        {
+          "t_s": 0.3,
+          "occlusion": 0.0,
+          "scorable": true,
+          "detection_scores": [],
+          "detection_positions_world": [],
+          "nearby_output_tracks": [
+            {
+              "id": 2,
+              "distance_m": 1.8156
+            },
+            {
+              "id": 6,
+              "distance_m": 1.0221
+            }
+          ],
+          "event_track_states": {
+            "2": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                16.299,
+                -4.2103
+              ]
+            },
+            "6": {
+              "state": "confirmed",
+              "missed_steps": 0,
+              "position_world": [
+                14.9854,
+                -1.7133
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "oru_gap_steps_histogram": {
+    "2": 1396,
+    "3": 360,
+    "4": 120,
+    "5": 49,
+    "6": 30,
+    "7": 13,
+    "8": 5,
+    "9": 3,
+    "10": 4,
+    "11": 5
+  },
+  "oru_calls": 1985,
+  "oru_gap_mean_steps": 2.534005037783375,
+  "oru_gap_max_steps": 11
+}
